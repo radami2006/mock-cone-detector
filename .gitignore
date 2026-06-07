@@ -1,0 +1,37 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache y bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuracion local y secretos
+.env
+.env.*
+*.local
+
+# Salidas generadas por el detector/YOLO
+runs/
+outputs/
+
+# Pesos y modelos descargados
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mlmodel
+*.tflite
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
